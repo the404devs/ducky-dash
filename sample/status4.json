@@ -1,0 +1,51 @@
+{
+    "result": {
+        "status": {
+            "virtual_sdcard": {
+                "progress": 0.0, 
+                "file_position": 0.0, 
+                "is_active": false, 
+                "file_path": null, 
+                "file_size": 0.0
+            }, 
+            "print_stats": {
+                "print_duration": 0.0, 
+                "total_duration": 0.0, 
+                "filament_used": 0.0, 
+                "filename": "", 
+                "state": "standby", 
+                "message": ""
+            }, 
+            "toolhead": {
+                "square_corner_velocity": 9.0, 
+                "max_accel": 5000.0, 
+                "homed_axes": "xyz", 
+                "estimated_print_time": 21134.239803119046, 
+                "fan_mode": 0, 
+                "max_velocity": 270.0, 
+                "print_time": 20417.85073195237, 
+                "print_mode": 1, 
+                "max_accel_to_decel": 20000.0, 
+                "axis_minimum": [-8.5, -0.5, -5.0, 0.0], 
+                "stalls": 0, 
+                "axis_maximum": [235.1, 235.1, 270.1, 0.0], 
+                "position": [-3.0, 230.0, 103.96, 3679.398159999996], 
+                "extruder": "extruder"
+            }, 
+            "heater_bed": {
+                "temperature": 37.96, 
+                "power": 0.0, 
+                "target": 0.0
+            }, 
+            "extruder": {
+                "pressure_advance": 0.02, 
+                "target": 0.0, 
+                "power": 0.0, 
+                "can_extrude": false, 
+                "smooth_time": 0.04, 
+                "temperature": 36.33
+            }
+        }, 
+        "eventtime": 21165.7276213
+    }
+}
